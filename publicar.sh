@@ -29,9 +29,11 @@ LOADER="forge"
 LOADER_VERSION="47.4.20"
 MC_VERSION="1.20.1"
 
-SSH_HOST="${SSH_HOST:-192.168.0.13}"
-SSH_PORT="${SSH_PORT:-6454}"
-SSH_USER="${SSH_USER:-serverkb}"
+# VPS (antes serverkb en 192.168.0.13:6454). Entra con tu clave como "debian",
+# dueño de /var/www/modpacks en el VPS (nginx solo necesita leer).
+SSH_HOST="${SSH_HOST:-146.59.226.157}"
+SSH_PORT="${SSH_PORT:-22}"
+SSH_USER="${SSH_USER:-debian}"
 REMOTE_BASE="${REMOTE_BASE:-/var/www/modpacks}"
 PUBLIC_BASE="${PUBLIC_BASE:-https://me.jonaykb.com/modpacks}"
 
